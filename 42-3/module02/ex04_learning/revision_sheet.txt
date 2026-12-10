@@ -1,0 +1,18 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+A fraction shows equal parts of a whole. It has two numbers:
+- Top number (numerator): how many equal parts you have or are talking about.
+- Bottom number (denominator): how many equal parts the whole is split into.
+For example, in 3/4, the whole is split into 4 equal parts and you have 3 of them.
+
+AN EVERYDAY EXAMPLE
+Imagine you have a pizza cut into 8 equal slices and you eat 3 slices.
+- The whole pizza has 8 equal slices, so the bottom number is 8.
+- You ate 3 slices, so the top number is 3.
+- You ate 3/8 of the pizza! That leaves 5/8 of the pizza for everyone else.
+
+REMEMBER
+- Parts must be EQUAL in size to make a fraction.
+- The bigger the bottom number (for the same whole), the smaller each single piece is (1/4 of a cake is smaller than 1/2 of the same cake).
+- Always check your work by picturing the pieces!
