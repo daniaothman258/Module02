@@ -1,0 +1,44 @@
+1. SPENDING BY CATEGORY
+
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|---|---|---|---|---|
+| Housing | 2205.40 | 2212.10 | 2253.50 | 6671.00 |
+| Food | 756.95 | 847.60 | 760.60 | 2365.15 |
+| Transport | 164.40 | 208.80 | 164.40 | 537.60 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Leisure | 46.00 | 342.90 | 0.00 | 388.90 |
+| Subscriptions | 80.97 | 80.97 | 113.96 | 275.90 |
+| Communications | 85.00 | 85.00 | 85.00 | 255.00 |
+| Other | 23.80 | 0.00 | 103.00 | 126.80 |
+| Total | 3496.52 | 3911.37 | 3614.46 | 11022.35 |
+
+2. ANOMALIES
+
+| Date | Label | Amount (€) | Problem |
+|---|---|---|---|
+| 3 months ago, day 12 | DD STREAMGALAXY | -12.99 | Duplicate direct debit charge on the exact same day (appears twice: -12.99 and -12.99). |
+| 2 months ago, day 12 | DD STREAMGALAXY | -12.99 | Repeated duplicate direct debit charge on day 12 (appears twice: -12.99 and -12.99). |
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET | -132.40 | Duplicate card charge of the exact same amount on the same day at the same supermarket (-132.40 twice). |
+| Last month, day 12 | DD STREAMGALAXY | -15.99 | Two StreamGalaxy charges on the same day (-15.99 and -12.99) with a higher amount (-15.99) than previous months. |
+
+3. SAVINGS
+
+| Saving | Calculation | Gain over a year (€) |
+|---|---|---|
+| Cancel Light City fitness club membership (ZAPHOD FITNESS CLUB LIGHT CITY) | €45.00/month x 12 months | 540.00 |
+| Remove duplicate monthly StreamGalaxy charge (€12.99 billed twice) | €12.99/month x 12 months | 155.88 |
+| Stop Light City transport passes after moving (CARD LIGHT CITY TRANSPORT PASS X2) | €96.00/month x 12 months | 1152.00 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
+| Item | Monthly amount (€) | Comment |
+|---|---|---|
+| Rent | 1650.00 | New Magrathea rent including charges (down from €2,050.00 in Light City) |
+| Electricity | 95.37 | Estimated from 3-month average (€95.40, €102.10, €88.60) |
+| Food | 788.38 | Estimated from 3-month average (€756.95, €847.60, €760.60) |
+| Transport & Fuel | 83.20 | Estimated average fuel spending (€68.40, €112.80, €68.40); Light City transport pass x2 and residence parking (€60) removed |
+| Insurance | 134.00 | Home (€42.00), home contents (€38.00), and spacecar (€54.00) |
+| Communications | 85.00 | Broadband (€35.00) and mobile plans x2 (€50.00) |
+| Subscriptions | 52.97 | StreamGalaxy (€12.99), Babel Music Family (€9.99), Galactic Prime (€29.99); Light City gym (€45.00) dropped |
+| Leisure & Misc | 100.00 | Conservative monthly allowance for outings/miscellaneous after move |
+| Total | 2988.92 | Sum of estimated monthly categories on Magrathea |

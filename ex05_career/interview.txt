@@ -1,0 +1,28 @@
+QUESTION 1
+Recruiter: Welcome! You have five years as a warehouse manager and four years as a logistics operative at Kuiper Stellar Transport. How does that experience prepare you to coordinate material flows between our three workshops and various suppliers on Magrathea?
+Candidate: At Kuiper Stellar Transport, I managed a 3,000 m² warehouse, led an 8-person team, and coordinated delivery schedules across 4 planets, alongside earlier hands-on experience in order picking and quality control. That taught me how to keep inventory moving smoothly and catch bottlenecks early so downstream teams are never left waiting.
+
+QUESTION 2
+Recruiter: In this role, you will manage a team of five order pickers and work closely with partner carriers. How do you approach team coordination and carrier negotiations?
+Candidate: I have led a team of 8 warehouse staff, trained new starters, and negotiated directly with 3 partner carriers. I focus on clear expectations, practical daily organization, and reliable communication with carriers so schedules and deliveries stay on track.
+
+QUESTION 3
+Recruiter: Monitoring stock levels, tracking logistics indicators, and spotting improvements to reduce errors and lead times are key parts of the job. Can you share an example from your work?
+Candidate: When we rolled out new stock-tracking software at Kuiper Stellar Transport, inventory errors went down by 30%. I also use GalactiStock and spreadsheets with formulas and pivot tables regularly to organize data and keep track of stock accurately.
+
+QUESTION 4
+Recruiter: Many of our suppliers are Vogons, and GalactiLean certification is listed as desirable. Where do you stand on both?
+Candidate: I speak Galactic Standard fluently and have a basic knowledge of Vogon, which helps with everyday communication, though I do not hold a GalactiLean certification. I rely on strong spreadsheet analysis, stock-tracking software, and practical process improvements to reduce errors.
+
+QUESTION 5
+Recruiter: Our permanent contract starts in six weeks on Magrathea. How ready are you for this move and role?
+Candidate: I am relocating to Magrathea and am ready to step into a permanent role there. My background in warehouse operations, stock systems, and carrier coordination gives me a solid foundation to contribute quickly.
+
+RECRUITER'S FEEDBACK
+Strengths:
+1. Clear, concrete alignment with the role, backed by real figures and responsibilities from the CV (5 years as warehouse manager, 8-person team, 4 planets, 3 carriers, and 30% reduction in inventory errors) without fabricating credentials.
+2. Honest and transparent response regarding Vogon (basic) and GalactiLean certification (not held), paired with practical strengths in GalactiStock and spreadsheets.
+
+Areas for improvement:
+1. Connect past experience even more directly to coordinating specifically across 3 workshops and external suppliers (rocks, oceans, fjords) and reducing lead times.
+2. Give a concrete example of how you handle disagreements or delays during carrier negotiations or team shifts.
